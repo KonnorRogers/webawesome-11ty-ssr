@@ -8,7 +8,8 @@
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <title>Web + Build Awesome SSR</title>
     <link href="/webawesome/dist-cdn/styles/webawesome.css" rel="stylesheet">
-    <script type="module" src="/webawesome/dist-cdn/webawesome.js"></script>
+    <!-- Handles hydration on the frontend + discovering the components -->
+    <script type="module" src="/webawesome/dist-cdn/webawesome.ssr-loader.js"></script>
   </head>
   <body>
     <wa-page mobile-breakpoint="920" view="desktop">
