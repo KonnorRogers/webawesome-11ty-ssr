@@ -7,10 +7,9 @@ export default async function(eleventyConfig) {
     componentModules: webawesomeComponents.map((c) => `./node_modules/${c}`),
   });
 
-	eleventyConfig.addPassthroughCopy({
-	  "./node_modules/@awesome.me/webawesome/**/*.js": "webawesome",
-	  "./node_modules/@awesome.me/webawesome/**/*.css": "webawesome",
-	});
+  eleventyConfig.addPassthroughCopy({
+    "./node_modules/@awesome.me/webawesome": "webawesome",
+  });
 };
 
 export const config = {
