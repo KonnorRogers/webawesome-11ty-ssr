@@ -1,10 +1,17 @@
 import litPlugin from '@lit-labs/eleventy-plugin-lit'
-import {webawesomeComponents} from "./webawesome-components.js"
+import * as fs from "node:fs"
+import * as path from "node:path"
+
+const webawesomeDir = "./node_modules/@awesome.me/webawesome"
+const webawesomeComponentsDir = path.join(webawesomeDir, "dist", "components")
+const webawesomeComponents = fs.readdirSync(webawesomeComponentsDir).map((componentName) => {
+  return path.join(webawesomeComponentsDir, componentName, componentName + ".js")
+})
 
 export default async function(eleventyConfig) {
   eleventyConfig.addPlugin(litPlugin, {
     mode: 'worker',
-    componentModules: webawesomeComponents.map((c) => `./node_modules/${c}`),
+    componentModules: webawesomeComponents
   });
 
   eleventyConfig.addPassthroughCopy({
