@@ -3,8 +3,8 @@
 ## Getting started
 
 ```bash
-git clone https://github.com/KonnorRogers/webawesome-11ty-ssr
-cd webawesome-11ty-ssr
+git clone https://github.com/KonnorRogers/11ty-webawesome-ssr
+cd 11ty-webawesome-ssr
 npm install
 npm run start
 ```
